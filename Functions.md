@@ -1,8 +1,8 @@
 The Code Snippets plugin includes many functions and methods for easily manipulating your snippets.
 
-## Snippet manipulation
+For the functions that begin with `$code_snippets->` you will need to add the line `global $code_snippets;` to the start of your function/file in order to use the function.
 
-You will need to add the line `global $code_snippets;` to the start of your function/file in order to use the below snippets.
+## Snippet manipulation
 
 `$code_snippets->activate( $ids, $scope )`
 
