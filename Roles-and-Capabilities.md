@@ -6,7 +6,7 @@ Prior to version 1.9 there were three capabilities:
 
 * `manage_snippets`
 * `install_snippets`
-* `edit_snippets
+* `edit_snippets`
 
 As well as their counterparts for the network admin:
 
