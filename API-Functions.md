@@ -12,6 +12,12 @@ This function takes an array of snippet IDs and sets their active status to acti
 
 This function takes an array of snippet IDs and sets their active status to deactivated.
 
+## Database table operations
+
+`get_table_name( $scope = '', $check_screen = true )`
+
+Returns the snippet table name. If the `$scope` argument is `network` or `multisite` it will return the network table name; otherwise it will return the site table name. If the `$scope` is not set the function will attempt to query the current admin screen to determine if in network admin or not. To disable this behaviour pass `false` for the `$check_screen` argument.
+
 ## Snippet administration
 
 `add_snippets_page( $page_title, $menu_title, $capability, $menu_slug, $function = '' )`
