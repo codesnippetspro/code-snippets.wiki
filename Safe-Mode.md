@@ -4,6 +4,8 @@ Now, there are a few ways that we could do this. We could delete the Code Snippe
 
 ## Step 1: Activate safe mode
 
+![screenshot](http://i.imgur.com/rm9paoM.jpg)
+
 The first step is to turn on safe mode. This can be achieved by [editing the `wp-config.php` file](http://codex.wordpress.org/Editing_wp-config.php) and adding this line:
 
 ```php
@@ -14,6 +16,10 @@ define('CODE_SNIPPETS_SAFE_MODE', true);
 
 Now you should be able to log into your WordPress admin and deactivate the snippet that's causing problems.
 
-Step 3: Turn off safe mode
+![screenshot](http://i.imgur.com/sbMdTmn.jpg)
 
-Now that everything's working, we can turn off safe mode so the valid snippets can run properly. Simply edit your `wp-config.php` file and remove the line we added before.
+## Step 3: Turn off safe mode
+
+Now that everything's working, we can turn off safe mode so the valid snippets can run properly. Simply edit your `wp-config.php` file and remove the line that was added before.
+
+![screenshot](http://i.imgur.com/4XDNZzm.jpg)
